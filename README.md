@@ -1,8 +1,10 @@
-DESCRIPTION
+# DESCRIPTION
+
 HTML/CSS portfolio page with navigation, About, Projects, and Contact sections. 
 Link (https://somtodavidchiebuka.github.io/html-portfolio-page-1/). 
 
-OTHER PROJECTS
+# OTHER PROJECTS
+
 Webpage using media queries to adapt across desktops, tablets, and mobile. Link(https://somtodavidchiebuka.github.io/portfolio-responsiveness-2/). 
 
 Animations and hover effects added to webpage elements. Link(https://somtodavidchiebuka.github.io/css-animation-3/). 
