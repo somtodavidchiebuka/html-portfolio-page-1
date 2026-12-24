@@ -152,7 +152,7 @@ nav .page-nav a:hover::after{
     width: 100vw;
     margin-top: 75px;
     max-width: 100%;
-    background-image: url(project-resources/home-image.jpg);
+    background-image: url(project-resources/home-image.jpg) !important;
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
