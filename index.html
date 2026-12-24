@@ -1,92 +1,223 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
     <head>
         <title>Portfolio Page</title>
+
         <!-- SEO -->
         <meta name="description" content="Personal Portfolio Page">
         <meta name="keywords" content="portfolio, personal, my work">
         <meta name="author" content="Somto David Chiebuka">
-        <meta name="viewport" content="width-device-width, initial-scale=1.0">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
         <!-- CSS LINK -->
         <link href="style.css" rel="stylesheet">
+
         <!-- PAGE FONT LINK -->
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
         <!-- FONT AWESOME LINK -->
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" 
-            integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" 
-            crossorigin="anonymous" referrerpolicy="no-referrer">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css">
     </head>
+
     <body>
+
+        <!-- NAVIGATION SECTION -->
         <header>
-            <!-- NAVIGATION SECTION -->
             <nav>
                 <div class="logo-container">
-                    <img src="project-resources/logo-white.png" alt="logo">
+                    <img src="project-resources/logo-white.png" alt="Dave Logo">
                 </div>
+
                 <div class="page-nav">
                     <ul>
-                        <li><a target="" alt="About Page" >About</a></li>
-                        <li><a target="" alt="Skills Page" >Skills</a></li>
-                        <li><a target="" alt="Projects Page" >Projects</a></li>
-                        <li><a target="" alt="Contact Page" >Contact</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
                     </ul>
                 </div>
+
                 <div class="social-container">
                     <p class="social-handle">
-                        <a href="#" alt="Instagram Logo">
+                        <a href="#" aria-label="Instagram">
                             <i class="fa-brands fa-instagram"></i>
                         </a>
-                        <a href="#" alt="Tiktok Logo">
+
+                        <a href="#" aria-label="TikTok">
                             <i class="fa-brands fa-tiktok"></i>
                         </a>
-                        <a href="#" alt="X Logo">
+
+                        <a href="#" aria-label="X">
                             <i class="fa-brands fa-x-twitter"></i>
                         </a>
                     </p>
                 </div>
             </nav>
         </header>
-    
-        <article>
-            <!-- DESCRIPTION SECTION -->
-            <section class="chapter">
-                <div class="info">
-                    <button>WORK WITH DAVE</button>
-                    <h1>Designs by Dave</h1>
-                    <p>David's portfolio website is an expression of his abilities to
-                        innovate through design. Just as his creations know no bounds, his designs
-                        embrace the same spirit. Elegant, beautiful and functional.
-                    </p>
-                    <p>-this describes the soul of anything Made by Dave.</p>
-                </div>
-            </section>
-        </article>
 
-        <footer>
-            <!-- FOOTER SECTION -->
+        <!-- DESCRIPTION SECTION -->
+        <section class="chapter" id="about">
+
+            <div class="info">
+
+                <button>WORK WITH DAVE</button>
+
+                <h1>Designs by Dave</h1>
+
+                <p style="background-color: rgba(0, 0, 0, 0.432);">
+                    David's portfolio website is an expression of his abilities
+                    to innovate through design. Just as his creations know no
+                    bounds, his designs embrace the same spirit.
+                    Elegant, beautiful and functional.
+                </p>
+                <p style="background-color: rgba(0, 0, 0, 0.432);">    
+                    - This describes the soul of anything Made by Dave.
+                </p>
+
+
+                <!-- PROJECTS SECTION -->
+
+                <h1  class="section-heading" id="projects">My Projects</h1>
+
+                <div class="project-grid">
+
+                    <!-- GRID HEADINGS -->
+                    <div class="grid-heading">GitHub Repositories</div>
+                    <div class="grid-heading">Live Websites</div>
+
+                    <!-- PROJECT 2 -->
+                    <div class="project-item">
+                        <a href="https://github.com/somtodavidchiebuka/portfolio-responsiveness-2" target="_blank">Responsive Portfolio</a>
+                    </div>
+                    <div class="project-item">
+                        <a href="https://somtodavidchiebuka.github.io/portfolio-responsiveness-2/" target="_blank">View Website</a>
+                    </div>
+
+                    <!-- PROJECT 3 -->
+                    <div class="project-item">
+                        <a href="https://github.com/somtodavidchiebuka/css-animation-3" target="_blank">CSS Animations</a>
+                    </div>
+                    <div class="project-item">
+                        <a href="https://somtodavidchiebuka.github.io/css-animation-3/" target="_blank">View Website</a>
+                    </div>
+
+                    <!-- PROJECT 4 -->
+                    <div class="project-item">
+                        <a href="https://github.com/somtodavidchiebuka/form-styling-4" target="_blank">Form Styling</a>
+                    </div>
+                    <div class="project-item">
+                        <a href="https://somtodavidchiebuka.github.io/form-styling-4/" target="_blank">View Website</a>
+                    </div>
+
+                    <!-- PROJECT 5 -->
+                    <div class="project-item">
+                        <a href="https://github.com/somtodavidchiebuka/flexbox-grid-layout-5" target="_blank">Flexbox and Grid</a>
+                    </div>
+                    <div class="project-item">
+                        <a href="https://somtodavidchiebuka.github.io/flexbox-grid-layout-5/" target="_blank">View Website</a>
+                    </div>
+
+                    <!-- PROJECT 6 -->
+                    <div class="project-item">
+                        <a href="https://github.com/somtodavidchiebuka/typography-6" target="_blank">Typography</a>
+                    </div>
+                    <div class="project-item">
+                        <a href="https://somtodavidchiebuka.github.io/typography-6/" target="_blank">View Website</a>
+                    </div>
+
+                    <!-- PROJECT 7 -->
+                    <div class="project-item">
+                        <a href="https://github.com/somtodavidchiebuka/image-gallery-challenge-7" target="_blank">Image Gallery</a>
+                    </div>
+                    <div class="project-item">
+                        <a href="https://somtodavidchiebuka.github.io/image-gallery-challenge-7/" target="_blank">View Website</a>
+                    </div>
+
+                    <!-- PROJECT 8 -->
+                    <div class="project-item">
+                        <a href="https://github.com/somtodavidchiebuka/css-framework-8" target="_blank">CSS Framework</a>
+                    </div>
+                    <div class="project-item">
+                        <a href="https://somtodavidchiebuka.github.io/css-framework-8/" target="_blank">View Website</a>
+                    </div>
+
+                    <!-- PROJECT 9 -->
+                    <div class="project-item">
+                        <a href="https://github.com/somtodavidchiebuka/map-page-9" target="_blank">Map Page</a>
+                    </div>
+                    <div class="project-item">
+                        <a href="https://somtodavidchiebuka.github.io/map-page-9/" target="_blank">View Website</a>
+                    </div>
+
+                    <!-- PROJECT 10 -->
+                    <div class="project-item">
+                        <a href="https://github.com/somtodavidchiebuka/accessibility-challenge-10" target="_blank">Accessibility</a>
+                    </div>
+                    <div class="project-item">
+                        <a href="https://somtodavidchiebuka.github.io/accessibility-challenge-10/" target="_blank">View Website</a>
+                    </div>
+
+                    <!-- PROJECT 11 -->
+                    <div class="project-item">
+                        <a href="https://github.com/somtodavidchiebuka/image-to-html-conversion-11" target="_blank">Image to HTML</a>
+                    </div>
+                    <div class="project-item">
+                        <a href="https://somtodavidchiebuka.github.io/image-to-html-conversion-11/" target="_blank">View Website</a>
+                    </div>
+
+                    <!-- PROJECT 12 -->
+                    <div class="project-item">
+                        <a href="https://github.com/somtodavidchiebuka/html-email-template-challenge-12" target="_blank">HTML Email Template</a>
+                    </div>
+                    <div class="project-item">
+                        <a href="https://somtodavidchiebuka.github.io/html-email-template-challenge-12/" target="_blank">View Website</a>
+                    </div>
+
+                    <!-- PROJECT 13 -->
+                    <div class="project-item">
+                        <a href="https://github.com/somtodavidchiebuka/web-application-UI-design-challenge-13" target="_blank">Stock Trading Web App</a>
+                    </div>
+                    <div class="project-item">
+                        <a href="https://somtodavidchiebuka.github.io/web-application-UI-design-challenge-13/" target="_blank">View Website</a>
+                    </div>
+
+                </div>
+
+        <!-- FOOTER SECTION -->
+        <footer id="contact">
+
             <div class="footer-content">
-                <p>&copy; 2026  Dave Personal Portfolio. All rights reserved.</p>
-                    <ul class="footer-links">
-                        <li><a target="" alt="About Page" >About</a></li>
-                        <li><a target="" alt="Skills Page" >Skills</a></li>
-                        <li><a target="" alt="Projects Page" >Projects</a></li>
-                        <li><a target="" alt="Contact Page" >Contact</a></li>
-                    </ul>
+
+                <p>&copy; 2026 Dave Personal Portfolio. All rights reserved.</p>
+
+                <ul class="footer-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
 
                 <p class="footer-handles">
-                    <a href="#" alt="Instagram Logo">
+
+                    <a href="#" aria-label="Instagram">
                         <i class="fa-brands fa-instagram"></i>
                     </a>
-                    <a href="#" alt="Tiktok Logo">
+
+                    <a href="#" aria-label="TikTok">
                         <i class="fa-brands fa-tiktok"></i>
                     </a>
-                    <a href="#" alt="X Logo">
+
+                    <a href="#" aria-label="X">
                         <i class="fa-brands fa-x-twitter"></i>
                     </a>
+
                 </p>
+
             </div>
+
         </footer>
 
     </body>

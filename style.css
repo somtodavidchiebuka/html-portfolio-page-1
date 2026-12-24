@@ -1,4 +1,12 @@
+
+/* GENERAL STYLES */
+
+* {
+    box-sizing: border-box;
+}
+
 body {
+    margin: 0;
     color: white;
     background-color: rgb(255, 116, 123);
     font-family: "Montserrat", sans-serif;
@@ -10,70 +18,66 @@ nav {
     position: fixed;
     z-index: 1000;
     width: 100%;
-    padding-top: 8px;
-    padding-bottom: 7px;
-    top: 0px;
-    left: 0px;
+    padding: 8px 10px;
+    top: 0;
+    left: 0;
     background-color: rgb(64, 16, 13);
 
-
-    display: inline-flex;
+    display: flex;
     justify-content: space-between;
     align-items: center;
-    padding-left: 10px;
-    padding-right: 10px;
-    box-sizing: border-box;
 }
 
 nav ul {
     list-style: none;
-    margin: 0px;
-    padding: 0px;
-    display: inline-flex;
+    margin: 0;
+    padding: 0;
+
+    display: flex;
     justify-content: center;
     align-items: center;
 }
 
 nav li {
-    margin: 0px;
+    margin: 0;
     padding-right: 15px;
 }
 
-nav .page-nav a{
-    display:inline-block;
+nav .page-nav a {
+    display: inline-block;
     position: relative;
     font-size: 16px;
     text-decoration: none;
-    padding: 5px;
-    padding-right: 15px;
-    padding-left: 15px;
-    border-width: 1px;
-    border-style: solid transparent;
-    border-color: white;
+    padding: 10px 15px;
+    border: 1px solid transparent;
     border-radius: 5px;
-    cursor: pointer;;
+    cursor: pointer;
+    color: #e6e6e6;
+    background-color: transparent;
 }
 
+/* SOCIAL MEDIA */
+
 nav .social-container {
-    display: inline-flex;
+    display: flex;
     align-items: center;
 }
 
 nav .social-handle {
-    margin: 0px;
+    margin: 0;
 }
 
 nav .social-handle a {
     color: white;
     padding: 3px;
     font-size: 20px;
-    margin-top: 0px;
-    margin-bottom: 10px;
     text-decoration: none;
 }
 
+/* LOGO */
+
 nav .logo-container {
-    display: inline-flex;
+    display: flex;
     align-items: center;
     margin: 0;
 }
@@ -85,49 +89,27 @@ nav .logo-container img {
 }
 
 /* NAVIGATION ANIMATION */
+
 nav .page-nav li {
     text-transform: uppercase;
     position: relative;
     border: none;
-    transform: 0.2s;
-    background-color: 0.2s;
-    outline: none;
+    transition: transform 0.2s;
 }
 
-nav .page-nav li:active{
-    transform: translate(3px);
-}
-
-nav .page-nav a {
-    background-color: transparent;
-    color: #e6e6e6;
+nav .page-nav li:active {
+    transform: translateY(3px);
 }
 
 /* HOVER ANIMATION */
-nav .page-nav a:hover{
-    background-color: transparent;
-    box-shadow: none;
+
+nav .page-nav a:hover {
     color: #e6e6e6;
 }
 
-nav .page-nav a::before{
+nav .page-nav a::after {
     content: "";
-    position:absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    border-color: rgb(255, 116, 123);
-    transition: opacity 0.3s; border: 0.3s;
-}
-
-nav .page-nav a:hover::before{
-    opacity: 0;
-}
-
-nav .page-nav a::after{
-    content: "";
-    position:absolute;
+    position: absolute;
     top: 0;
     left: 0;
     width: 100%;
@@ -140,55 +122,51 @@ nav .page-nav a::after{
     transition: transform 0.3s, opacity 0.3s;
 }
 
-nav .page-nav a:hover::after{
+nav .page-nav a:hover::after {
     opacity: 1;
     transform: scaleX(1) scaleY(1);
 }
 
-/* DESCRIPTION SECTION STYLES */
+/* DESCRIPTION SECTION */
 
 .chapter {
-    height: 100vh;
-    width: 100vw;
+    min-height: 100vh;
+    width: 100%;
     margin-top: 75px;
-    max-width: 100%;
-    background-image: url(project-resources/home-image.jpg) !important;
+    background-image: url("project-resources/home-image.jpg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     position: relative;
-
-
 }
 
 .info {
-    width: 500px;
+    width: 100%;
     display: flex;
     flex-direction: column;
-    justify-content: left;
+    justify-content: flex-start;
     text-align: left;
 
-    padding-top: 220px;
+    padding-top: 150px;
     padding-left: 11px;
+    padding-right: 11px;
 }
 
 .info button {
-    padding: 10px;
-    padding-left: 15px;
-    padding-right: 15px;
+    padding: 10px 15px;
     width: 200px;
     font-weight: bold;
     cursor: pointer;
     background-color: rgb(167, 207, 248);
 
-    border-width: 2px;
-    border-style: solid;
+    border: 2px solid rgb(64, 16, 13);
     border-radius: 7px;
-    border-color: rgb(64, 16, 13);
     color: rgb(64, 16, 13);
 }
 
-.info h1, .info p {
+.chapter .info h1,
+.chapter .info p {
+    display: inline-block;
     margin-top: 5px;
 }
 
@@ -196,14 +174,42 @@ nav .page-nav a:hover::after{
     color: rgb(64, 16, 13);
 }
 
-/* FOOTER SECTION STYLES */
+.section-heading {
+    color: rgb(64, 16, 13);
+    margin-top: 30px !important;
+}
+
+/* PROJECT LINKS */
+
+.project-list {
+    padding-left: 25px;
+    margin-top: 5px;
+}
+
+.project-list li {
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
+
+.project-list a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.project-list a:hover {
+    color: rgb(167, 207, 248);
+    text-decoration: underline;
+}
+
+/* FOOTER SECTION */
 
 footer {
     background-color: rgb(64, 16, 13);
-    padding: 40px 0;
+    padding: 40px 15px;
     color: white;
+    z-index: 1000;
 }
-
 
 .footer-content {
     text-align: center;
@@ -214,6 +220,7 @@ footer {
 .footer-links {
     list-style-type: none;
     padding: 0;
+
     display: flex;
     justify-content: center;
     gap: 20px;
@@ -224,16 +231,144 @@ footer {
     text-decoration: none;
 }
 
+.footer-links a:hover {
+    color: rgb(167, 207, 248);
+}
+
 .footer-handles {
-    margin-top: 0px;
+    margin-top: 10px;
 }
 
 .footer-handles a {
     color: white;
     padding: 3px;
     font-size: 20px;
-    margin-top: 0px;
-    margin-bottom: 10px;
     text-decoration: none;
     margin-right: 11px;
+}
+
+/* RESPONSIVENESS */
+
+@media screen and (max-width: 768px) {
+
+    nav {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    nav .logo-container img {
+        width: 85px;
+    }
+
+    nav .page-nav {
+        order: 3;
+        width: 100%;
+    }
+
+    nav .page-nav ul {
+        flex-wrap: wrap;
+    }
+
+    nav .page-nav li {
+        padding-right: 5px;
+    }
+
+    nav .page-nav a {
+        font-size: 12px;
+        padding: 8px;
+    }
+
+    .chapter {
+        margin-top: 105px;
+    }
+
+    .info {
+        padding-top: 80px;
+    }
+
+    .footer-links {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+}
+
+
+
+/* PROJECT GRID LAYOUT */
+
+.project-grid {
+    display: grid;
+    /* TWO EQUAL COLUMNS */
+    grid-template-columns: 1fr 1fr;
+
+    gap: 10px;
+
+    width: 100%;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+/* GRID HEADINGS */
+
+.grid-heading {
+    background-color: rgb(64, 16, 13);
+    color: rgb(167, 207, 248);
+
+    padding: 12px;
+
+    font-weight: bold;
+    text-align: center;
+
+    border-radius: 5px;
+}
+
+/* PROJECT ITEMS */
+
+.project-item {
+    background-color: rgba(64, 16, 13, 0.8);
+    padding: 12px;
+    width: 100%;
+    border-radius: 5px;
+    text-align: center;
+    transition: background-color 0.3s;
+}
+
+/* PROJECT LINKS */
+
+.project-item a {
+    color: white;
+    text-decoration: none;
+    display: block;
+}
+
+/* HOVER EFFECT */
+
+.project-item:hover {
+    background-color: rgb(64, 16, 13);
+}
+
+.project-item a:hover {
+    color: rgb(167, 207, 248);
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media screen and (max-width: 600px) {
+
+    .chapter .info h1, .chapter .section-heading h1 {
+       color : rgb(255, 255, 255);
+    }
+
+    .project-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 5px;
+    }
+
+    .grid-heading,
+    .project-item {
+        padding: 8px 5px;
+        font-size: 12px;
+        overflow-wrap: anywhere;
+    }
+
 }
